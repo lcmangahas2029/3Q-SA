@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Play • Boba Bounce!</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">🧋</div>
+      <div class="brand-text">
+        <div class="brand-title">Boba Bounce!</div>
+        <div class="brand-subtitle">How to Play</div>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Primary">
+      <a class="nav-link" href="index.html">Play</a>
+      <a class="nav-link is-active" href="instructions.html">How to Play</a>
+      <a class="nav-link" href="about.html">About Devs</a>
+      <button class="nav-link button-link" type="button" id="toggleSound" aria-pressed="true">🔊 Sound</button>
+    </nav>
+  </header>
+
+  <main id="main" class="page">
+    <section class="card">
+      <h1 class="h1">How to Play</h1>
+
+      <ul class="list">
+        <li><strong>Move:</strong> ⬅️➡️ or <strong>A / D</strong></li>
+        <li><strong>Pause:</strong> <strong>P</strong></li>
+      </ul>
+
+      <h2 class="h2 section-title">Scoring</h2>
+      <ul class="list">
+        <li>Catch <strong>🟤 Pearl</strong>, <strong>🧡 Jelly</strong>, or <strong>🧊 Ice</strong> to gain points.</li>
+      </ul>
+
+      <h2 class="h2 section-title">Leveling Up (How to reach Level 6)</h2>
+      <ul class="list">
+        <li>You level up by reaching the <strong>score goal</strong> for your current level.</li>
+        <li>When you hit the goal, the game shows <strong>“Level ___!”</strong> and moves you to the next level.</li>
+        <li>Keep catching items to raise your score until you reach <strong>Level 6</strong>.</li>
+        <li><strong>Win:</strong> Reach the score goal on <strong>Level 6</strong>.</li>
+      </ul>
+
+      <h2 class="h2 section-title">Lives / Losing</h2>
+      <ul class="list">
+        <li>If <strong>any item</strong> falls off the bottom (you miss it) → <strong>lose 1 life</strong>.</li>
+        <li>If you catch <strong>🧨 Cursed Straw</strong> → <strong>instant lose</strong>.</li>
+        <li>When lives reach <strong>0</strong> → <strong>Game Over</strong>.</li>
+        <li><strong>Practice mode:</strong> 🧨 will NOT end the game (testing mode).</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span id="footerYear"></span>
+    <span class="dot">•</span>
+    <span>3Q - SA</span>
+  </footer>
+
+  <script src="common.js"></script>
+</body>
+</html>

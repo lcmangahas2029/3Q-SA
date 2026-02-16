@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boba Bounce!</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">🧋</div>
+      <div class="brand-text">
+        <div class="brand-title">Boba Bounce!</div>
+        <div class="brand-subtitle">Catch cute toppings. Avoid the cursed straw.</div>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Primary">
+      <a class="nav-link is-active" href="index.html">Play</a>
+      <a class="nav-link" href="instructions.html">How to Play</a>
+      <a class="nav-link" href="about.html">About Devs</a>
+      <button class="nav-link button-link" type="button" id="toggleSound" aria-pressed="true" title="Toggle sound">
+        🔊 Sound
+      </button>
+    </nav>
+  </header>
+
+  <main id="main" class="page">
+    <section class="card game-layout">
+      <!-- hidden heading for validator -->
+      <h2 style="position:absolute; left:-9999px;">Game Area</h2>
+
+      <div class="hud hud-wide" role="group" aria-label="Game stats">
+        <div class="hud-item"><span class="hud-label">Score</span><span class="hud-value" id="uiScore">0</span></div>
+        <div class="hud-item"><span class="hud-label">Level</span><span class="hud-value" id="uiLevel">1</span></div>
+        <div class="hud-item"><span class="hud-label">Lives</span><span class="hud-value" id="uiLives">3</span></div>
+        <div class="hud-item"><span class="hud-label">High</span><span class="hud-value" id="uiHigh">0</span></div>
+      </div>
+
+      <div class="game-frame big" role="group" aria-label="Game area">
+        <canvas id="gameCanvas" width="700" height="300" aria-label="Boba Bounce game canvas">
+          Your browser does not support canvas.
+        </canvas>
+        <div class="status-bar" aria-live="polite">
+          <span id="uiMessage">Click <strong>Start</strong> to play!</span>
+        </div>
+      </div>
+
+      <div class="game-controls">
+        <button class="btn btn-primary" type="button" id="btnStart">Start</button>
+        <button class="btn" type="button" id="btnPractice">Practice</button>
+        <button class="btn" type="button" id="btnReset">Reset High</button>
+
+        <div class="tiny-tips" role="group" aria-label="Quick controls">
+          <span class="pill">⬅️➡️ / A-D</span>
+          <span class="pill">P Pause</span>
+          <span class="pill">🧨 = instant lose</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span id="footerYear"></span>
+    <span class="dot">•</span>
+    <span>3Q - SA</span>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
+
+
+

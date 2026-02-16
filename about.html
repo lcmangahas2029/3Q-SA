@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About the Developers • Boba Bounce!</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">🧋</div>
+      <div class="brand-text">
+        <div class="brand-title">Boba Bounce!</div>
+        <div class="brand-subtitle">About the Developers</div>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Primary">
+      <a class="nav-link" href="index.html">Play</a>
+      <a class="nav-link" href="instructions.html">How to Play</a>
+      <a class="nav-link is-active" href="about.html">About Devs</a>
+      <button class="nav-link button-link" type="button" id="toggleSound" aria-pressed="true" title="Toggle sound">
+        🔊 Sound
+      </button>
+    </nav>
+  </header>
+
+  <main id="main" class="page">
+    <section class="card">
+      <h1 class="h1">About the Developers</h1>
+      <p class="text">
+        We made a simple, cozy boba-catching game: collect toppings for points and avoid the <strong>🧨 cursed straw</strong>.
+      </p>
+
+      <div class="grid-3" role="group" aria-label="Developer roles">
+        <article class="dev-card">
+          <div class="dev-emoji" aria-hidden="true">🎨</div>
+          <h2 class="h3">Code / Design</h2>
+          <p class="mini">Name: <span class="fill">Louise Ysabel Mangahas</span></p>
+          <p class="mini">Work: Colors, layout, theme</p>
+        </article>
+
+        <article class="dev-card">
+          <div class="dev-emoji" aria-hidden="true">🧠</div>
+          <h2 class="h3">Game Logic</h2>
+          <p class="mini">Name: <span class="fill">Rian Loraine Esguerra</span></p>
+          <p class="mini">Work: Canvas, scoring, levels</p>
+        </article>
+
+        <article class="dev-card">
+          <div class="dev-emoji" aria-hidden="true">🧪</div>
+          <h2 class="h3">Testing</h2>
+          <p class="mini">Name: <span class="fill">Zachary Athan Cabalu</span></p>
+          <p class="mini">Work: Balance + bug checks</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="h2">Cheat Sheet (for testing)</h2>
+      <div class="soft-box">
+        <ul class="list">
+          <li><strong>Practice mode</strong> = safe mode (🧨 will not end the game)</li>
+          <li><strong>P</strong> = Pause / unpause</li>
+          <li><strong>Reset High</strong> button = clears saved high score</li>
+        </ul>
+      </div>
+      <p class="mini">Note: Cheats are only for testing and checking gameplay quickly.</p>
+    </section>
+
+    <section class="card">
+      <h2 class="h2">References / Inspirations</h2>
+
+      <ul class="list">
+        <li>
+          <strong>Fruit Ninja</strong> — inspiration for falling object reaction mechanics
+          and avoiding hazards while scoring.
+        </li>
+
+        <li>
+          <strong>Classic “Catch the Falling Objects” arcade games</strong> — inspiration
+          for the core gameplay loop of catching items while preventing misses.
+        </li>
+
+        <li>
+          <strong>Egg Catching handheld / browser games</strong> — inspiration for timing,
+          movement, and life-based challenge systems.
+        </li>
+
+        <li>
+          <strong>Papa’s food-themed mini-games</strong> — inspiration for cute food visuals
+          and casual gameplay style.
+        </li>
+
+        <li>
+          W3Schools JavaScript references used for implementation.
+        </li>
+      </ul>
+
+      <p class="mini">
+        This project was independently designed and developed using VSCode: HTML, CSS, and JavaScript.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span id="footerYear"></span>
+    <span class="dot">•</span>
+    <span>3Q - SA</span>
+  </footer>
+
+  <script src="common.js"></script>
+</body>
+</html>
